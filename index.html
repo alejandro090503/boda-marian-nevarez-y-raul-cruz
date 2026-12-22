@@ -174,7 +174,7 @@ img{max-width:100%}
 /* ── 1. HERO ───────────────────────────────────────────── */
 #hero{min-height:100svh;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;padding:0 24px;background:var(--night)}
 .hero-bg{position:absolute;inset:-12% 0;z-index:0}
-.hero-drift{position:absolute;inset:0;background:url('fotos-cliente/foto-3.jpg') center 28%/cover no-repeat;animation:heroDrift 26s ease-in-out infinite alternate}
+.hero-drift{position:absolute;inset:0;animation:heroDrift 26s ease-in-out infinite alternate}
 @keyframes heroDrift{0%{transform:translate3d(0,0,0) scale(1.02)}100%{transform:translate3d(-2%,-1.6%,0) scale(1.10)}}
 .hero-sheen{position:absolute;inset:0;z-index:1;overflow:hidden;mix-blend-mode:soft-light;pointer-events:none}
 .hero-sheen i{position:absolute;top:-10%;bottom:-10%;left:0;width:70%;background:linear-gradient(115deg,transparent 0%,rgba(255,246,224,.75) 50%,transparent 100%);transform:translateX(-110%);animation:heroSheen 9s ease-in-out infinite}
@@ -961,6 +961,18 @@ img{max-width:100%}
 #footer .ft-msg,#footer .ft-date,.el-credit{color:#1f3b4e}.el-credit{font-size:18px;font-weight:700}
 .ft-date{font-size:17px;letter-spacing:1.2px}
 #gallery [class*="eyebrow"],#gallery [class*="lbl"],#rsvp [class*="eyebrow"],.rv-pases-label{color:var(--accent-deep)!important;letter-spacing:2.2px!important}
+.hero-arte{position:absolute;inset:0;z-index:0}
+.ha-papel{position:absolute;left:-4%;right:-4%;top:-20px;height:48%;background:url(arte/relieve-a.webp) center/cover;-webkit-mask-image:linear-gradient(#000 45%,transparent);mask-image:linear-gradient(#000 45%,transparent);animation:haPapel 22s ease-in-out infinite alternate}
+@keyframes haPapel{to{transform:scale(1.07)}}
+.hero-arte img{position:absolute;height:auto}
+.ha-ramo{width:min(280px,34svh);left:50%;bottom:418px;transform:translateX(-50%)}
+.ha-rama{width:min(200px,24svh);left:50%;bottom:422px}
+.ha-rama.a{transform:translateX(-90%)}.ha-rama.b{transform:translateX(-10%) scaleX(-1)}
+#hero{background:none!important;-webkit-mask-image:none!important;mask-image:none!important}
+.hero-veil{display:none}.hero-names{filter:none!important}
+.hero-names,.hero-names .amp,.casc b{color:#2c5068!important;-webkit-text-fill-color:#2c5068}.casc b{animation:none}
+.hero-eyebrow,.hero-meta,.hero-meta span,.h-scroll span{color:#2c5068!important;text-shadow:none}.hero-meta span{opacity:1}
+.h-scroll-line{background:linear-gradient(to bottom,#2c5068,transparent)}
 @media (prefers-reduced-motion:reduce){.guirnalda div,.btn,.env-amazon-btn,.rv-btn{animation:none!important}}
 </style>
 </head>
@@ -1014,7 +1026,6 @@ img{max-width:100%}
     <li><a href="#dresscode">Vestimenta</a></li>
     <li><a href="#gifts">Regalos</a></li>
     <li><a href="#album">Álbum</a></li>
-    <li><a href="#gallery">Galería</a></li>
     <li><a href="#family">Familia</a></li>
     <li><a href="#rsvp">Confirmar</a></li>
   </ul>
@@ -1025,7 +1036,7 @@ img{max-width:100%}
 
 <!-- ═══════════ 1. HERO ═══════════ -->
 <section id="hero">
-  <div class="hero-bg" id="heroBg"><i class="hero-drift"></i></div>
+  <div class="hero-arte" id="heroBg" aria-hidden="true"><i class="ha-papel"></i><img class="ha-rama a" src="arte/rama.webp" alt=""><img class="ha-rama b" src="arte/rama.webp" alt=""><img class="ha-ramo" src="arte/ramo-rosas.webp" alt=""></div>
   
   <div class="hero-veil" aria-hidden="true"></div>
   <div class="hero-cnt" id="hCnt">
@@ -1192,55 +1203,6 @@ img{max-width:100%}
   <p class="album-aviso on-ink">El álbum de fotos se habilita el día del evento. Regresa aquí y sube todas tus fotos de la celebración.</p>
 </section>
 
-<!-- ═══════════ GALERÍA · CARRUSEL 3D (Marian & Raúl) ═══════════
-     Requiere: gallery.css, gallery.js, GSAP 3.12.5 (core). Llamar initGallery3D() tras cargar GSAP.
-     Fotos: placeholders de fotos-cliente/ (carga normal, sin atributo loading, a propósito). -->
-<section id="gallery" class="g3d-section" aria-label="Galería de fotos">
-  <p class="g3d-eyebrow">Nuestros momentos</p>
-  <h2 class="g3d-title foil-text">Nuestra historia</h2>
-  
-  <span class="g3d-orn" aria-hidden="true"></span>
-
-  <div class="g3d-scene" id="g3d-scene">
-    <div class="g3d-ring" id="g3d-ring">
-      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 1 de 6">
-        <div class="g3d-frame"><img src="fotos-cliente/foto-1.jpg" alt="Marian y Raúl en las escaleras" draggable="false" style="object-position:50% 70%"></div>
-        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-1.jpg" alt="" draggable="false" style="object-position:50% 70%"></div><i class="g3d-veil"></i></div>
-      </div>
-      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 2 de 6">
-        <div class="g3d-frame"><img src="fotos-cliente/foto-2.jpg" alt="Marian y Raúl caminando de la mano" draggable="false" style="object-position:50% 60%"></div>
-        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-2.jpg" alt="" draggable="false" style="object-position:50% 60%"></div><i class="g3d-veil"></i></div>
-      </div>
-      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 3 de 6">
-        <div class="g3d-frame"><img src="fotos-cliente/foto-4.jpg" alt="Marian sonriendo con Raúl detrás" draggable="false" style="object-position:50% 85%"></div>
-        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-4.jpg" alt="" draggable="false" style="object-position:50% 85%"></div><i class="g3d-veil"></i></div>
-      </div>
-      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 4 de 6">
-        <div class="g3d-frame"><img src="fotos-cliente/foto-7.jpg" alt="Marian y Raúl besándose frente al ventanal" draggable="false" style="object-position:71% 50%"></div>
-        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-7.jpg" alt="" draggable="false" style="object-position:71% 50%"></div><i class="g3d-veil"></i></div>
-      </div>
-      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 5 de 6">
-        <div class="g3d-frame"><img src="fotos-cliente/foto-5.jpg" alt="Marian y Raúl paseando por la ciudad" draggable="false" style="object-position:50% 50%"></div>
-        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-5.jpg" alt="" draggable="false" style="object-position:50% 50%"></div><i class="g3d-veil"></i></div>
-      </div>
-      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 6 de 6">
-        <div class="g3d-frame"><img src="fotos-cliente/foto-6.jpg" alt="Raúl corriendo con Marian detrás" draggable="false" style="object-position:50% 55%"></div>
-        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-6.jpg" alt="" draggable="false" style="object-position:50% 55%"></div><i class="g3d-veil"></i></div>
-      </div>
-    </div>
-  </div>
-
-  <p class="g3d-hint"><span aria-hidden="true">&#8592;</span> Desliza para girar <span aria-hidden="true">&#8594;</span></p>
-
-  <!-- Lightbox: initGallery3D() lo mueve a <body> para que position:fixed no dependa de ancestros transformados -->
-  <div class="g3d-lb" id="g3d-lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
-    <button class="g3d-lb-close" type="button" aria-label="Cerrar">&times;</button>
-    <button class="g3d-lb-nav g3d-lb-prev" type="button" aria-label="Foto anterior">&#8249;</button>
-    <figure class="g3d-lb-fig"><img class="g3d-lb-img" src="" alt=""></figure>
-    <button class="g3d-lb-nav g3d-lb-next" type="button" aria-label="Foto siguiente">&#8250;</button>
-    <p class="g3d-lb-count" aria-live="polite"></p>
-  </div>
-</section>
 
 <!-- ═══════════ FAMILIA ═══════════ -->
 <section id="family">
@@ -1569,8 +1531,6 @@ function initAutoScroll(){
     let v = MAXV * ease;
     const y = window.scrollY;
     if (y < innerHeight * .9) v *= .75;
-    const g = document.getElementById('gallery').getBoundingClientRect();
-    if (g.top < innerHeight && g.bottom > 0) v *= .7;
     pos += v * dt;
     window.scrollTo(0, pos); expected = window.scrollY;
     if (pos >= document.documentElement.scrollHeight - innerHeight - 2) return stop();

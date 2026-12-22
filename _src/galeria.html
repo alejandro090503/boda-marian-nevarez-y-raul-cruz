@@ -1,0 +1,46 @@
+<section id="gallery" class="g3d-section" aria-label="Galería de fotos">
+  <p class="g3d-eyebrow">Nuestros momentos</p>
+  <h2 class="g3d-title foil-text">Nuestra historia</h2>
+  
+  <span class="g3d-orn" aria-hidden="true"></span>
+
+  <div class="g3d-scene" id="g3d-scene">
+    <div class="g3d-ring" id="g3d-ring">
+      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 1 de 6">
+        <div class="g3d-frame"><img src="fotos-cliente/foto-1.jpg" alt="Marian y Raúl en las escaleras" draggable="false" style="object-position:50% 70%"></div>
+        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-1.jpg" alt="" draggable="false" style="object-position:50% 70%"></div><i class="g3d-veil"></i></div>
+      </div>
+      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 2 de 6">
+        <div class="g3d-frame"><img src="fotos-cliente/foto-2.jpg" alt="Marian y Raúl caminando de la mano" draggable="false" style="object-position:50% 60%"></div>
+        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-2.jpg" alt="" draggable="false" style="object-position:50% 60%"></div><i class="g3d-veil"></i></div>
+      </div>
+      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 3 de 6">
+        <div class="g3d-frame"><img src="fotos-cliente/foto-4.jpg" alt="Marian sonriendo con Raúl detrás" draggable="false" style="object-position:50% 85%"></div>
+        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-4.jpg" alt="" draggable="false" style="object-position:50% 85%"></div><i class="g3d-veil"></i></div>
+      </div>
+      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 4 de 6">
+        <div class="g3d-frame"><img src="fotos-cliente/foto-7.jpg" alt="Marian y Raúl besándose frente al ventanal" draggable="false" style="object-position:71% 50%"></div>
+        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-7.jpg" alt="" draggable="false" style="object-position:71% 50%"></div><i class="g3d-veil"></i></div>
+      </div>
+      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 5 de 6">
+        <div class="g3d-frame"><img src="fotos-cliente/foto-5.jpg" alt="Marian y Raúl paseando por la ciudad" draggable="false" style="object-position:50% 50%"></div>
+        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-5.jpg" alt="" draggable="false" style="object-position:50% 50%"></div><i class="g3d-veil"></i></div>
+      </div>
+      <div class="g3d-card" role="button" tabindex="0" aria-label="Ver foto 6 de 6">
+        <div class="g3d-frame"><img src="fotos-cliente/foto-6.jpg" alt="Raúl corriendo con Marian detrás" draggable="false" style="object-position:50% 55%"></div>
+        <div class="g3d-refl" aria-hidden="true"><div class="g3d-refl-flip"><img src="fotos-cliente/foto-6.jpg" alt="" draggable="false" style="object-position:50% 55%"></div><i class="g3d-veil"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="g3d-hint"><span aria-hidden="true">&#8592;</span> Desliza para girar <span aria-hidden="true">&#8594;</span></p>
+
+  <!-- Lightbox: initGallery3D() lo mueve a <body> para que position:fixed no dependa de ancestros transformados -->
+  <div class="g3d-lb" id="g3d-lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+    <button class="g3d-lb-close" type="button" aria-label="Cerrar">&times;</button>
+    <button class="g3d-lb-nav g3d-lb-prev" type="button" aria-label="Foto anterior">&#8249;</button>
+    <figure class="g3d-lb-fig"><img class="g3d-lb-img" src="" alt=""></figure>
+    <button class="g3d-lb-nav g3d-lb-next" type="button" aria-label="Foto siguiente">&#8250;</button>
+    <p class="g3d-lb-count" aria-live="polite"></p>
+  </div>
+</section>
