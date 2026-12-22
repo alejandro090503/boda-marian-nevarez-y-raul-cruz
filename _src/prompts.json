@@ -1,0 +1,62 @@
+[
+ {
+  "archivo": "arte/registro-civil.webp",
+  "tipo": "imagen",
+  "formato": "1:1",
+  "transparente": true,
+  "referencias": [
+   "sobre.jpg"
+  ],
+  "prompt": "Dos anillos de boda dorados entrelazados descansando sobre un acta de matrimonio enrollada con listón azul, junto a una pluma fuente y una ramita de flores azules. Pieza aislada y centrada, completa, con margen alrededor, sobre fondo blanco puro liso para recortarla. Estilo: acuarela fina en azul porcelana monocromo sobre papel de algodón, como la loza azul y blanca pintada a mano; azul niebla #B1CAD3, azul acero #5F94B4 y azul profundo #2C5068, con toques mínimos de champán dorado #C9AB72; pinceladas transparentes, bordes de pigmento, luz suave, elegante y delicado. Sin texto, sin letras, sin marcos, sin sombras duras, sin logotipos."
+ },
+ {
+  "archivo": "arte/comida.webp",
+  "tipo": "imagen",
+  "formato": "1:1",
+  "transparente": true,
+  "referencias": [
+   "sobre.jpg"
+  ],
+  "prompt": "Rincón de una mesa de comida en el jardín de una casa: plato de porcelana azul y blanca, cubiertos champán, copa, servilleta de lino y una ramita de olivo azul. Ambiente íntimo y familiar, de día. Pieza aislada y centrada, completa, con margen alrededor, sobre fondo blanco puro liso para recortarla. Estilo: acuarela fina en azul porcelana monocromo sobre papel de algodón, como la loza azul y blanca pintada a mano; azul niebla #B1CAD3, azul acero #5F94B4 y azul profundo #2C5068, con toques mínimos de champán dorado #C9AB72; pinceladas transparentes, bordes de pigmento, luz suave, elegante y delicado. Sin texto, sin letras, sin marcos, sin sombras duras, sin logotipos."
+ },
+ {
+  "archivo": "arte/ramo-rosas.webp",
+  "tipo": "imagen",
+  "formato": "1:1",
+  "transparente": true,
+  "referencias": [
+   "sobre.jpg"
+  ],
+  "prompt": "Ramo de novia de rosas de jardín, peonías abiertas y hojas ligeras, frondoso y ancho, con los tallos cortos atados con un listón de seda. Pieza aislada y centrada, completa, con margen alrededor, sobre fondo blanco puro liso para recortarla. Estilo: acuarela fina en azul porcelana monocromo sobre papel de algodón, como la loza azul y blanca pintada a mano; azul niebla #B1CAD3, azul acero #5F94B4 y azul profundo #2C5068, con toques mínimos de champán dorado #C9AB72; pinceladas transparentes, bordes de pigmento, luz suave, elegante y delicado. Sin texto, sin letras, sin marcos, sin sombras duras, sin logotipos."
+ },
+ {
+  "archivo": "caballero.png",
+  "tipo": "imagen",
+  "formato": "9:16",
+  "transparente": true,
+  "referencias": [
+   "sobre.jpg"
+  ],
+  "prompt": "Figura de moda de un hombre de cuerpo entero, de frente, sin rasgos de rostro, con traje semiformal azul acero, camisa blanca sin corbata y zapatos café; proporciones naturales, pose relajada. Pieza aislada y centrada, completa, con margen alrededor, sobre fondo blanco puro liso para recortarla. Estilo: acuarela fina en azul porcelana monocromo sobre papel de algodón, como la loza azul y blanca pintada a mano; azul niebla #B1CAD3, azul acero #5F94B4 y azul profundo #2C5068, con toques mínimos de champán dorado #C9AB72; pinceladas transparentes, bordes de pigmento, luz suave, elegante y delicado. Sin texto, sin letras, sin marcos, sin sombras duras, sin logotipos."
+ },
+ {
+  "archivo": "dama.png",
+  "tipo": "imagen",
+  "formato": "9:16",
+  "transparente": true,
+  "referencias": [
+   "sobre.jpg"
+  ],
+  "prompt": "Figura de moda de una mujer de cuerpo entero, de frente, sin rasgos de rostro, con vestido midi semiformal azul niebla de tela vaporosa y tacones champán; proporciones naturales, pose elegante. Pieza aislada y centrada, completa, con margen alrededor, sobre fondo blanco puro liso para recortarla. Estilo: acuarela fina en azul porcelana monocromo sobre papel de algodón, como la loza azul y blanca pintada a mano; azul niebla #B1CAD3, azul acero #5F94B4 y azul profundo #2C5068, con toques mínimos de champán dorado #C9AB72; pinceladas transparentes, bordes de pigmento, luz suave, elegante y delicado. Sin texto, sin letras, sin marcos, sin sombras duras, sin logotipos."
+ },
+ {
+  "archivo": "arte/portada.webp",
+  "tipo": "imagen",
+  "formato": "9:16",
+  "transparente": false,
+  "referencias": [
+   "sobre.jpg"
+  ],
+  "prompt": "Fondo vertical 1080x1920, ilustración plana 2D: cascada de peonías, rosas y hojas que cae desde las dos esquinas superiores y sube apenas desde las inferiores, sobre papel marfil #FBF8F3 con lavados de acuarela azul en las orillas y vetas finas champán. El centro y el tercio inferior quedan despejados y claros para escribir encima. Estilo: acuarela fina en azul porcelana monocromo sobre papel de algodón, como la loza azul y blanca pintada a mano; azul niebla #B1CAD3, azul acero #5F94B4 y azul profundo #2C5068, con toques mínimos de champán dorado #C9AB72; pinceladas transparentes, bordes de pigmento, luz suave, elegante y delicado. Sin texto, sin letras, sin marcos, sin sombras duras, sin logotipos."
+ }
+]
